@@ -1,0 +1,2 @@
+"""Shared communication protocol package."""
+
